@@ -393,7 +393,16 @@ async def pay1(callback_query: types.CallbackQuery):
 
     await bot.send_message(
         callback_query.from_user.id,
-        "💳 Оплатите и затем нажмите «Проверить оплату»",
+        f"<b>✦ WD PREMIUM ✦</b>\n"
+        f"<i>private members club</i>\n\n"
+        f"<b>ИНФОРМАЦИЯ О ЗАКАЗЕ</b>\n"
+        f"Тариф: <b>1 месяц</b>\n"
+        f"К оплате: <b>3 USDT</b>\n\n"
+        "<b>ОПЛАТА</b>\n"
+        "Перейдите к оплате через CryptoBot. После оплаты нажмите "
+        "«Проверить оплату». После подтверждения платежа доступ будет "
+        "предоставлен автоматически.\n\n"
+        "<i>wet dreams</i>",
         reply_markup=keyboard
     )
 
@@ -468,7 +477,16 @@ async def pay2(callback_query: types.CallbackQuery):
 
     await bot.send_message(
         callback_query.from_user.id,
-        "💳 Оплатите и затем нажмите «Проверить оплату»",
+        f"<b>✦ WD PREMIUM ✦</b>\n"
+        f"<i>private members club</i>\n\n"
+        f"<b>ИНФОРМАЦИЯ О ЗАКАЗЕ</b>\n"
+        f"Тариф: <b>2 месяца</b>\n"
+        f"К оплате: <b>5 USDT</b>\n\n"
+        "<b>ОПЛАТА</b>\n"
+        "Перейдите к оплате через CryptoBot. После оплаты нажмите "
+        "«Проверить оплату». После подтверждения платежа доступ будет "
+        "предоставлен автоматически.\n\n"
+        "<i>wet dreams</i>",
         reply_markup=keyboard
     )
 
@@ -543,7 +561,16 @@ async def pay3(callback_query: types.CallbackQuery):
 
     await bot.send_message(
         callback_query.from_user.id,
-        "💳 Оплатите и затем нажмите «Проверить оплату»",
+        f"<b>✦ WD PREMIUM ✦</b>\n"
+        f"<i>private members club</i>\n\n"
+        f"<b>ИНФОРМАЦИЯ О ЗАКАЗЕ</b>\n"
+        f"Тариф: <b>3 месяца</b>\n"
+        f"К оплате: <b>7 USDT</b>\n\n"
+        "<b>ОПЛАТА</b>\n"
+        "Перейдите к оплате через CryptoBot. После оплаты нажмите "
+        "«Проверить оплату». После подтверждения платежа доступ будет "
+        "предоставлен автоматически.\n\n"
+        "<i>wet dreams</i>",
         reply_markup=keyboard
     )
 
@@ -1157,12 +1184,15 @@ async def stars_payment_start(callback_query: types.CallbackQuery):
 
     await bot.send_message(
         callback_query.from_user.id,
-        f"<b>✦ WD PREMIUM ✦</b>\n"
-        f"<i>PRIVATE MEMBERS CLUB</i>\n\n"
-        f"<b>{plan['amount']} ⭐</b>\n"
-        f"<b>ДОСТУП НА {plan['days']} ДНЕЙ</b>\n\n"
-        f"Эксклюзивные истории, закрытый архив и особенный контент WD Premium.\n"
-        f"<i>Ваше личное пространство начинается здесь.</i>",
+        f"<b>✦ WD PREMIUM ✦</b>\\n"
+        f"<i>private members club</i>\\n\\n"
+        f"<b>ИНФОРМАЦИЯ О ЗАКАЗЕ</b>\\n"
+        f"Тариф: <b>{plan['tariff']}</b>\\n"
+        f"К оплате: <b>{plan['amount']} ⭐</b>\\n\\n"
+        "<b>ОПЛАТА</b>\\n"
+        "Нажмите кнопку ниже и подтвердите оплату Telegram Stars. "
+        "После подтверждения платежа доступ будет предоставлен автоматически.\\n\\n"
+        "<i>wet dreams</i>",
         parse_mode="HTML",
         reply_markup=keyboard
     )
