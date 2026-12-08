@@ -146,12 +146,10 @@ async def start(message: types.Message):
         message.chat.id,
         photo,
         caption=(
-            "🖤 <b>WET DREAMS</b>\n"
-            "<i>private premium story project</i>\n\n"
-
-            "Закрытая цифровая библиотека\n"
-            "авторских чувственных историй.\n\n"
-
+            "<b>✦ WET DREAMS ✦</b>\\n"
+            "<i>PRIVATE STORY PROJECT</i>\\n\\n"
+            "Авторские истории, созданные с вниманием\\n"
+            "к сюжету, атмосфере и деталям.\\n\\n"
             "<b>Выберите раздел ниже.</b>"
         ),
         parse_mode="HTML",
@@ -178,7 +176,7 @@ async def premium(callback_query: types.CallbackQuery):
 
     text = (
         "<b>✦ WD PREMIUM ✦</b>\n"
-        "<i>PRIVATE MEMBERS CLUB</i>\n\n"
+        "<i>private members club</i>\n\n"
         "WD Premium — закрытая подписка на эксклюзивный контент WET DREAMS. "
         "В подписку входят полные версии авторских историй 18+, дополнительные "
         "материалы и публикации, доступные исключительно участникам клуба.\n\n"
