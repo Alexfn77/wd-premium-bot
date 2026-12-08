@@ -147,7 +147,7 @@ async def start(message: types.Message):
         photo,
         caption=(
             "<b>✦ WET DREAMS ✦</b>\\n"
-            "<i>PRIVATE STORY PROJECT</i>\\n\\n"
+            "<i>private story project</i>\\n\\n"
             "Авторские истории, созданные с вниманием\\n"
             "к сюжету, атмосфере и деталям.\\n\\n"
             "<b>Выберите раздел ниже.</b>"
