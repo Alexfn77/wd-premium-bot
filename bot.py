@@ -596,11 +596,14 @@ async def yoomoney_payment_start(callback_query: types.CallbackQuery):
     await bot.send_message(
         callback_query.from_user.id,
         f"<b>✦ WD PREMIUM ✦</b>\n"
-        f"<i>Оплата через ЮMoney</i>\n\n"
+        f"<i>private members club</i>\n\n"
+        f"<b>ИНФОРМАЦИЯ О ЗАКАЗЕ</b>\n"
         f"Тариф: <b>{plan['tariff']}</b>\n"
-        f"Сумма: <b>{plan['amount']} ₽</b>\n\n"
-        "Нажмите кнопку ниже, выберите способ оплаты и подтвердите перевод.\n"
-        "Доступ будет выдан автоматически после подтверждения платежа.",
+        f"К оплате: <b>{plan['amount']} ₽</b>\n\n"
+        "<b>ОПЛАТА</b>\n"
+        "Выберите кошелёк ЮMoney или банковскую карту. "
+        "После подтверждения платежа доступ будет предоставлен автоматически.\n\n"
+        "<i>wet dreams</i>",
         parse_mode="HTML",
         reply_markup=keyboard
     )
