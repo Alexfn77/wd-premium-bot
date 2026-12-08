@@ -403,6 +403,7 @@ async def pay1(callback_query: types.CallbackQuery):
         "«Проверить оплату». После подтверждения платежа доступ будет "
         "предоставлен автоматически.\n\n"
         "<i>wet dreams</i>",
+        parse_mode="HTML",
         reply_markup=keyboard
     )
 
@@ -487,6 +488,7 @@ async def pay2(callback_query: types.CallbackQuery):
         "«Проверить оплату». После подтверждения платежа доступ будет "
         "предоставлен автоматически.\n\n"
         "<i>wet dreams</i>",
+        parse_mode="HTML",
         reply_markup=keyboard
     )
 
@@ -571,6 +573,7 @@ async def pay3(callback_query: types.CallbackQuery):
         "«Проверить оплату». После подтверждения платежа доступ будет "
         "предоставлен автоматически.\n\n"
         "<i>wet dreams</i>",
+        parse_mode="HTML",
         reply_markup=keyboard
     )
 
@@ -1184,14 +1187,14 @@ async def stars_payment_start(callback_query: types.CallbackQuery):
 
     await bot.send_message(
         callback_query.from_user.id,
-        f"<b>✦ WD PREMIUM ✦</b>\\n"
-        f"<i>private members club</i>\\n\\n"
-        f"<b>ИНФОРМАЦИЯ О ЗАКАЗЕ</b>\\n"
-        f"Тариф: <b>{plan['tariff']}</b>\\n"
-        f"К оплате: <b>{plan['amount']} ⭐</b>\\n\\n"
-        "<b>ОПЛАТА</b>\\n"
-        "Нажмите кнопку ниже и подтвердите оплату Telegram Stars. "
-        "После подтверждения платежа доступ будет предоставлен автоматически.\\n\\n"
+        f"<b>✦ WD PREMIUM ✦</b>\n"
+        f"<i>private members club</i>\n\n"
+        f"<b>ИНФОРМАЦИЯ О ЗАКАЗЕ</b>\n"
+        f"Тариф: <b>{plan['tariff']}</b>\n"
+        f"К оплате: <b>{plan['amount']} ⭐</b>\n\n"
+        "<b>ОПЛАТА</b>\n"
+        "Оплатите счёт в Telegram Stars. После подтверждения платежа "
+        "доступ будет предоставлен автоматически.\n\n"
         "<i>wet dreams</i>",
         parse_mode="HTML",
         reply_markup=keyboard
