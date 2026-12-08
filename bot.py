@@ -631,7 +631,7 @@ async def yoomoney_payment_start(callback_query: types.CallbackQuery):
         f"Тариф: <b>{plan['tariff']}</b>\n"
         f"К оплате: <b>{plan['amount']} ₽</b>\n\n"
         "<b>ОПЛАТА</b>\n"
-        "Выберите кошелёк ЮMoney или банковскую карту. "
+        "Выберите кошелёк ЮMoney или банковскую карту.\n"
         "После подтверждения платежа доступ будет предоставлен автоматически.\n\n"
         "<i>wet dreams</i>",
         parse_mode="HTML",
